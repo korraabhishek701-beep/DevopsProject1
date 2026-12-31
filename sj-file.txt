@@ -1,0 +1,47 @@
+DEVOPS LEARNING - WEEK 2
+
+What is DevOps? DevOps is a combination of Development and Operations. It helps teams build, test, and deploy applications faster.
+
+DevOps Tools:
+
+Linux - Operating System
+Git - Version Control System
+GitHub - Code Hosting Platform
+Jenkins - Continuous Integration and Continuous Deployment
+Docker - Containerization
+Kubernetes - Container Orchestration
+Ansible - Configuration Management
+Terraform - Infrastructure as Code
+AWS - Cloud Computing
+Prometheus - Monitoring
+Grafana - Visualization and Monitoring
+
+Linux Commands Practised:
+
+pwd
+ls
+cd
+mkdir
+touch
+cat
+nano
+cp
+mv
+rm
+
+Git Commands Practised:
+
+git init
+git add
+git status
+git commit
+git log
+git push
+git pull
+git clone
+
+Objective:
+
+To learn DevOps tools and understand how software development, testing, deployment, and operations work together.
+
+Project: My First DevOps Git Practice
